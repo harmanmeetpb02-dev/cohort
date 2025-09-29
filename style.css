@@ -1,0 +1,151 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.intro {
+  color: white;
+  height: 200px;
+  padding-top: 70px;
+  background-color: rgb(17, 17, 135);
+  text-align: center;
+}
+
+.intro h3 {
+  font-style: italic;
+  margin: 10px;
+}
+
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.aboutme {
+  padding: 20px;
+  background-color: aliceblue;
+    width: 80%;
+  border-radius: 10px;
+  color: black;
+  height: 150px;
+  border: 2px solid rgb(244, 238, 238);
+  text-align: center;
+  margin: 20px;
+}
+
+.aboutme h1 {
+  color: black;
+}
+
+.aboutme p {
+  color: black;
+  margin: 10px;
+}
+
+.education {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 80%;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: lightblue;
+
+}
+
+.edu {
+  background-color: white;
+  width: 70%;
+  padding: 15px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  font-weight: 800;
+
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+    width: 80%;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  background-color: yellow;
+}
+
+.skill {
+  background-color: white;
+  width: 70%;
+  padding: 15px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  font-weight: 800;
+
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+    width: 80%;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  background-color: lightyellow;
+}
+
+.proj{
+    background-color: white;
+  width: 70%;
+  padding: 15px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.contact-me{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+    width: 80%;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  background-color: lightpink;
+}
+
+.contact{
+      background-color: white;
+  width: 70%;
+  padding: 15px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  font-weight: 800;
+}
